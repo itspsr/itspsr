@@ -4,6 +4,7 @@
 
 [LinkedIn](https://www.linkedin.com/in/data-by-pratik/) &nbsp;·&nbsp;
 [Portfolio](https://itspsr.github.io/) &nbsp;·&nbsp;
+[All public projects](https://itspsr.github.io/projects.html) &nbsp;·&nbsp;
 [PlacementScore](https://placementscore.online) &nbsp;·&nbsp;
 [Email](mailto:pratik6472@gmail.com) &nbsp;·&nbsp;
 [GitHub](https://github.com/itspsr)
