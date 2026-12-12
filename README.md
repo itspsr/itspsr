@@ -13,6 +13,44 @@
 
 ---
 
+## Find a project
+
+**Data and spreadsheets**
+
+- [CSV Compare](https://github.com/itspsr/csv-compare) — Compare CSV files by ID and see changed cells offline.
+- [SheetPilot](https://github.com/itspsr/sheetpilot) — Analyze sales CSVs in a dashboard.
+- [TextKit](https://github.com/itspsr/textkit) — Clean text and format spreadsheet columns offline.
+- [Social Media Intelligence](https://github.com/itspsr/social-media-intelligence) — Explore marketing ROI in an Excel dashboard.
+
+**Files and devices**
+
+- [FerryLane](https://github.com/itspsr/ferrylane) — Transfer large files between iPhone and Android.
+- [PocketFold](https://github.com/itspsr/pocketfold-ios) — Protect iPhone files in an encrypted vault.
+- [TouchLink](https://github.com/itspsr/touchlink) — Share trackpad gestures and haptics on macOS.
+- [BharatBox](https://github.com/itspsr/bharatbox) — Explore an early self-hosted workspace for files and notes.
+
+**Developer tools**
+
+- [GitCrew](https://github.com/itspsr/gitcrew) — Test and deploy Git projects from a Python CLI.
+- [LimitLess AI](https://github.com/itspsr/limitless-ai) — Route AI requests across providers with fallback.
+- [Cirrus Desk](https://github.com/itspsr/cirrus-desk) — Access a Linux desktop from your browser.
+- [Velvet Onion](https://github.com/itspsr/velvet-onion) — Self-host a remote browser with Tor routing.
+
+**Job search**
+
+- [FirstRole Kit](https://github.com/itspsr/firstrole-kit) — Find graduate jobs and build a resume.
+- [Get Me a Job](https://github.com/itspsr/get-me-a-job) — Match a resume to jobs and track applications.
+
+**Writing and email**
+
+- [Draftlift](https://github.com/itspsr/draftlift) — Turn notes into LinkedIn drafts in your browser.
+- [TrendPost](https://github.com/itspsr/trendpost) — Draft X posts from trending topics and sources.
+- [MailPeek](https://github.com/itspsr/mailpeek) — Self-host email open and click tracking.
+
+[Browse the full project directory](https://itspsr.github.io/projects.html)
+
+---
+
 ## 01 / About
 
 I am a data and business-focused technology professional interested in translating complex information into clear decisions and useful digital products. My work spans business intelligence, machine learning, data analysis, and software projects.
