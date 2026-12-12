@@ -15,6 +15,8 @@
 
 ## Find a project
 
+[Jump to setup guides for 10 recent projects](https://itspsr.github.io/projects.html#start-here)
+
 **Data and spreadsheets**
 
 - [CSV Compare](https://github.com/itspsr/csv-compare) — Compare CSV files by ID and see changed cells offline.
@@ -31,6 +33,7 @@
 
 **Developer tools**
 
+- [Free Claude Code](https://github.com/itspsr/free-claude-code) — Connect coding agents to AI providers through a local Python proxy.
 - [GitCrew](https://github.com/itspsr/gitcrew) — Test and deploy Git projects from a Python CLI.
 - [LimitLess AI](https://github.com/itspsr/limitless-ai) — Route AI requests across providers with fallback.
 - [Cirrus Desk](https://github.com/itspsr/cirrus-desk) — Access a Linux desktop from your browser.
